@@ -15,7 +15,9 @@
   "constraints": {
     "go": "1.26"
   },
-  "dependencyDashboardOSVVulnerabilitySummary": "all",
+  "dependencyDashboard": {
+    "osvVulnerabilitySummary": "all"
+  },
   "osvVulnerabilityAlerts": true,
   "postUpdateOptions": [
     "gomodTidy",
